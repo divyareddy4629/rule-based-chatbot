@@ -1,0 +1,26 @@
+[
+    {
+        "pattern": "hi|hello|hey",
+        "response": "Hello! How can I help you?"
+    },
+    {
+        "pattern": "my name is (.*)",
+        "response": "Nice to meet you, \\1!"
+    },
+    {
+        "pattern": "what is your name",
+        "response": "I am a rule-based chatbot created for a college project."
+    },
+    {
+        "pattern": "fees|fee structure|course fees",
+        "response": "The course fee is approximately ₹50,000 per year."
+    },
+    {
+        "pattern": "timing|college timing|working hours",
+        "response": "College timings are from 9:00 AM to 4:00 PM."
+    },
+    {
+        "pattern": "location|where is the college",
+        "response": "The college is located in Andhra Pradesh, India."
+    }
+]
